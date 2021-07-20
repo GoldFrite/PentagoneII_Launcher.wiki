@@ -1,4 +1,4 @@
-L'**AdminTool** est un site français développé exclusivement pour les Launchers étant développés par GoldFrite. Il est actuellement en phase Bêta. Il permet de gérer différents éléments du Launcher, tels que les News ou le ModPack que devra télécharger le Launcher.
+L'**[AdminTool](http://minecraft-launcher.medianewsonline.com/)** est un site français développé exclusivement pour les Launchers étant développés par GoldFrite. Il est actuellement en phase Bêta. Il permet de gérer différents éléments du Launcher, tels que les News ou le ModPack que devra télécharger le Launcher.
 
 ## Présentation de l'AdminTool
 
@@ -44,3 +44,4 @@ L'AdminTool comprend aussi une page Tutoriels, qui aident à comprendre comment 
 
 Les sources du site sont privées.
 Le site est développé en HTML, CSS, JavaScript et PHP.
+Le site ne comprend pas de certificat SSL.
