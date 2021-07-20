@@ -39,3 +39,8 @@ Le compte serveur peut :
 ## Tutoriels
 
 L'AdminTool comprend aussi une page Tutoriels, qui aident à comprendre comment fonctionne l'AdminTool, et comment un Client peut gérer son Launcher lui-même (mises à jour, par ex).
+
+## Etat du site
+
+Les sources du site sont privées.
+Le site est développé en HTML, CSS, JavaScript et PHP.
